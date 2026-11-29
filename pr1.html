@@ -1,0 +1,337 @@
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>LUGX Game Store</title>
+
+    <style>
+
+        body {
+            margin: 0;
+            font-family: Arial;
+            background-color: #f5f5f5;
+        }
+
+        /* HEADER */
+
+        .header {
+            background-color: #0171f9;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 50px;
+        }
+
+        .logo {
+            width: 100px;
+        }
+
+        .header-links a {
+            color: white;
+            padding: 10px 15px;
+            text-decoration: none;
+            border-radius: 15px;
+        }
+
+        .header-links a:hover {
+            background-color: #2386fe;
+        }
+
+        .header-links button {
+            background-color: #ee6268;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 20px;
+            cursor: pointer;
+        }
+
+        /* HERO */
+
+        .hero {
+            background-color: #0171f9;
+            color: white;
+            padding: 70px 50px;
+            border-radius: 0 0 80px 80px;
+        }
+
+        .hero h1 {
+            font-size: 40px;
+        }
+
+        .hero p {
+            font-size: 18px;
+        }
+
+        .hero button {
+            background-color: #ee6268;
+            color: white;
+            border: none;
+            padding: 15px 25px;
+            border-radius: 25px;
+            cursor: pointer;
+        }
+
+        /* GAMES */
+
+        .games {
+            padding: 40px 50px;
+        }
+
+        .games h2 {
+            color: #0171f9;
+            text-align: center;
+            font-size: 30px;
+        }
+
+        .game-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .game {
+            background-color: white;
+            border-radius: 20px;
+            overflow: hidden;
+        }
+
+        .game img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .game-info {
+            padding: 20px;
+        }
+
+        .game-info h3 {
+            color: black;
+        }
+
+        .category {
+            color: gray;
+        }
+
+        .price {
+            color: #ee6268;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .game button {
+            background-color: #0171f9;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 20px;
+            cursor: pointer;
+        }
+
+        .game button:hover {
+            background-color: #ee6268;
+        }
+
+        /* FOOTER */
+
+        footer {
+            background-color: #0171f9;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            border-radius: 50px 50px 0 0;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <div class="header">
+
+        <img class="logo" src="images/logo.png">
+
+        <div class="header-links">
+
+            <a href="#">Home</a>
+            <a href="#games">Our Shop</a>
+            <a href="#contact">Contact</a>
+            <a href="#">About</a>
+
+            <button>Sign In</button>
+
+        </div>
+
+    </div>
+
+    <!-- HERO -->
+
+    <div class="hero">
+
+        <h3>WELCOME TO LUGX</h3>
+
+        <h1>BEST GAMING STORE</h1>
+
+        <p>
+            Discover and buy your favorite games
+            at the best prices!
+        </p>
+
+        <button>
+            Shop Now
+        </button>
+
+    </div>
+
+    <!-- GAMES -->
+
+    <div class="games" id="games">
+
+        <h2>POPULAR GAMES</h2>
+
+        <div class="game-container">
+
+            <!-- GAME 1 -->
+
+            <div class="game">
+
+                <img src="https://cdn.akamai.steamstatic.com/steam/apps/271590/header.jpg">
+
+                <div class="game-info">
+
+                    <p class="category">Action / Adventure</p>
+
+                    <h3>GTA V</h3>
+
+                    <p class="price">$29.99</p>
+
+                    <button>Buy Now</button>
+
+                </div>
+
+            </div>
+
+            <!-- GAME 2 -->
+
+            <div class="game">
+
+                <img src="https://cdn.akamai.steamstatic.com/steam/apps/1091500/header.jpg">
+
+                <div class="game-info">
+
+                    <p class="category">Action / RPG</p>
+
+                    <h3>Cyberpunk 2077</h3>
+
+                    <p class="price">$39.99</p>
+
+                    <button>Buy Now</button>
+
+                </div>
+
+            </div>
+
+            <!-- GAME 3 -->
+
+            <div class="game">
+
+                <img src="https://cdn.akamai.steamstatic.com/steam/apps/1174180/header.jpg">
+
+                <div class="game-info">
+
+                    <p class="category">Adventure</p>
+
+                    <h3>Red Dead Redemption 2</h3>
+
+                    <p class="price">$49.99</p>
+
+                    <button>Buy Now</button>
+
+                </div>
+
+            </div>
+
+            <!-- GAME 4 -->
+
+            <div class="game">
+
+                <img src="https://cdn.akamai.steamstatic.com/steam/apps/1245620/header.jpg">
+
+                <div class="game-info">
+
+                    <p class="category">RPG / Adventure</p>
+
+                    <h3>Elden Ring</h3>
+
+                    <p class="price">$44.99</p>
+
+                    <button>Buy Now</button>
+
+                </div>
+
+            </div>
+
+            <!-- GAME 5 -->
+
+            <div class="game">
+
+                <img src="https://cdn.akamai.steamstatic.com/steam/apps/292030/header.jpg">
+
+                <div class="game-info">
+
+                    <p class="category">Adventure / RPG</p>
+
+                    <h3>The Witcher 3</h3>
+
+                    <p class="price">$19.99</p>
+
+                    <button>Buy Now</button>
+
+                </div>
+
+            </div>
+
+            <!-- GAME 6 -->
+
+            <div class="game">
+
+                <img src="https://cdn.akamai.steamstatic.com/steam/apps/570/header.jpg">
+
+                <div class="game-info">
+
+                    <p class="category">Strategy / MOBA</p>
+
+                    <h3>Dota 2</h3>
+
+                    <p class="price">FREE</p>
+
+                    <button>Buy Now</button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+
+    <footer id="contact">
+
+        <h3>LUGX GAME STORE</h3>
+
+        <p>Best Games, Best Prices!</p>
+
+        <p>Copyright 2026 LUGX Store</p>
+         <p>Designed and Created by: NAIM </p>
+
+    </footer>
+
+</body>
+
+</html>
